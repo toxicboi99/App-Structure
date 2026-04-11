@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "ZippyPair",
+    "slug": "zippypair",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/ZippyPair.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/ZippyPair.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#081120"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.zippypair.app",
+      "versionCode": 1,
+      "icon": "./assets/ZippyPair.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/ZippyPair.png",
+        "backgroundColor": "#081120"
+      }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1e761166-87d2-48b7-a562-992a23b0e0d7"
+      }
+    }
+  }
+}
